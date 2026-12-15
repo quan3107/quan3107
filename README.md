@@ -8,16 +8,16 @@
 
 ### Selected work
 
-**[Adaptive Two-Path Fourier Image Classifier](https://github.com/quan3107/Fourier-Image-Classification)** · `Python` `TensorFlow` `Keras` `SciPy`
+**[Adaptive Two-Path Fourier Image Classifier](https://github.com/quan3107/Fourier-Image-Classification)** · `Python` `TensorFlow` `Keras` `SciPy`<br/>
 A 170K-parameter spectral classifier trained on 30,000 noisy frequency-domain images, pairing a 1.5 ms GPU fast path with selective phase reconstruction on uncertain inputs. Reached **87.8% overall** (**96.6% clean**) accuracy on the locked holdout and reduced 180° rotation errors by **60%**.
 
-**[Fashion Intelligence](https://github.com/TrnLin/MLA2)** · `Python` `PyTorch` `FastAPI` `React` `Docker`
+**[Fashion Intelligence](https://github.com/TrnLin/MLA2)** · `Python` `PyTorch` `FastAPI` `React` `Docker`<br/>
 Four-person computer vision project across 32,700+ fashion images. Implemented the season classification pipeline with a compact multi-task PyTorch CNN beating ResNet-18 (**0.753 Macro-F1**, **9× fewer parameters**, **7× faster CPU inference**) and wired the models into a Dockerized FastAPI and React web app.
 
-**[NCE Learning Platform](https://github.com/quan3107/NCE-app)** · `TypeScript` `React` `Express` `PostgreSQL` `OpenAI API`
+**[NCE Learning Platform](https://github.com/quan3107/NCE-app)** · `TypeScript` `React` `Express` `PostgreSQL` `OpenAI API`<br/>
 Full-stack IELTS and New Concept English platform featuring teacher-reviewed AI writing feedback, an offline evaluation harness, Cloudflare R2 media handling, and PostgreSQL row-level security. Verified with **1,100+ automated tests** and **37 ms p95** load testing.
 
-**[ETEST Compass](https://github.com/quan3107/PhoFilledHackersProject)** · `TypeScript` `Next.js` `Drizzle` `PostgreSQL` `OpenAI API`
+**[ETEST Compass](https://github.com/quan3107/PhoFilledHackersProject)** · `TypeScript` `Next.js` `Drizzle` `PostgreSQL` `OpenAI API`<br/>
 Led a team of 4 from architecture to release on an AI US-admissions advisor that separates deterministic Reach/Target/Safety scoring from grounded LLM explanations across 52 curated universities.
 
 ---
