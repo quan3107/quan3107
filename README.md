@@ -38,9 +38,9 @@ Also working daily with **scikit-learn**, **NumPy**, **Pandas**, **SciPy**, **Ex
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=stars,issues&bg_color=0f0f0f&title_color=ffffff&text_color=a1a1aa&icon_color=dafa9c&border_color=262626&ring_color=dafa9c&hide_border=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=stars,issues&bg_color=ffffff&title_color=18181b&text_color=52525b&icon_color=15803d&border_color=e5e5e5&ring_color=15803d&hide_border=false" />
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=stars,issues&bg_color=0f0f0f&title_color=ffffff&text_color=a1a1aa&icon_color=dafa9c&border_color=262626&ring_color=dafa9c&hide_border=false" alt="Tran Dinh Quan GitHub Stats" height="154" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=stars%2Cissues&bg_color=0f0f0f&title_color=ffffff&text_color=a1a1aa&icon_color=dafa9c&border_color=262626&ring_color=dafa9c&hide_border=false" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=stars%2Cissues&bg_color=ffffff&title_color=18181b&text_color=52525b&icon_color=15803d&border_color=e5e5e5&ring_color=15803d&hide_border=false" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=stars%2Cissues&bg_color=0f0f0f&title_color=ffffff&text_color=a1a1aa&icon_color=dafa9c&border_color=262626&ring_color=dafa9c&hide_border=false" alt="Tran Dinh Quan GitHub Stats" height="154" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=quan3107&theme=tokyonight&background=0f0f0f&ring=dafa9c&fire=dafa9c&currStreakLabel=ffffff&currStreakNum=dafa9c&sideNums=ffffff&sideLabels=a1a1aa&dates=71717a&stroke=262626&border=262626&hide_border=false&disable_animations=true" />
