@@ -1,79 +1,61 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" alt="Tran Dinh Quan — Machine Learning and Full-Stack AI Builder" width="100%" />
+  <img src="./assets/hero-dark.svg" alt="Tran Dinh Quan — Machine learning and AI software" width="100%" />
 </picture>
 
 <br/><br/>
 
-### Selected Projects
+### Selected work
 
-<p align="center">
-  <a href="https://github.com/quan3107/Fourier-Image-Classification">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fourier-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-fourier-light.svg" />
-      <img src="./assets/card-fourier-dark.svg" alt="Fourier Image Classifier" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/TrnLin/MLA2">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fashion-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-fashion-light.svg" />
-      <img src="./assets/card-fashion-dark.svg" alt="Fashion Intelligence" width="49%" />
-    </picture>
-  </a>
-</p>
+**[Adaptive Two-Path Fourier Image Classifier](https://github.com/quan3107/Fourier-Image-Classification)** · `Python` `TensorFlow` `Keras` `SciPy`
+A 170K-parameter spectral classifier trained on 30,000 noisy frequency-domain images, pairing a 1.5 ms GPU fast path with selective phase reconstruction on uncertain inputs. Reached **87.8% overall** (**96.6% clean**) accuracy on the locked holdout and reduced 180° rotation errors by **60%**.
 
-<p align="center">
-  <a href="https://github.com/quan3107/NCE-app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-nce-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-nce-light.svg" />
-      <img src="./assets/card-nce-dark.svg" alt="NCE Learning Platform" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/quan3107/PhoFilledHackersProject">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-etest-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-etest-light.svg" />
-      <img src="./assets/card-etest-dark.svg" alt="ETEST Compass" width="49%" />
-    </picture>
-  </a>
-</p>
+**[Fashion Intelligence](https://github.com/TrnLin/MLA2)** · `Python` `PyTorch` `FastAPI` `React` `Docker`
+Four-person computer vision project across 32,700+ fashion images. Implemented the season classification pipeline with a compact multi-task PyTorch CNN beating ResNet-18 (**0.753 Macro-F1**, **9× fewer parameters**, **7× faster CPU inference**) and wired the models into a Dockerized FastAPI and React web app.
+
+**[NCE Learning Platform](https://github.com/quan3107/NCE-app)** · `TypeScript` `React` `Express` `PostgreSQL` `OpenAI API`
+Full-stack IELTS and New Concept English platform featuring teacher-reviewed AI writing feedback, an offline evaluation harness, Cloudflare R2 media handling, and PostgreSQL row-level security. Verified with **1,100+ automated tests** and **37 ms p95** load testing.
+
+**[ETEST Compass](https://github.com/quan3107/PhoFilledHackersProject)** · `TypeScript` `Next.js` `Drizzle` `PostgreSQL` `OpenAI API`
+Led a team of 4 from architecture to release on an AI US-admissions advisor that separates deterministic Reach/Target/Safety scoring from grounded LLM explanations across 52 curated universities.
 
 ---
 
-### Toolbox
+### Tools
 
-| ML & Data | Backend & Product | AI Workflow & Cloud |
-| :--- | :--- | :--- |
-| **Frameworks:** PyTorch, TensorFlow, Keras | **Languages:** Python, Java, TypeScript, JS | **AI Agents:** T3 Code, OpenAI Codex, Gemini Antigravity |
-| **Libraries:** scikit-learn, NumPy, Pandas, SciPy | **APIs & Web:** FastAPI, Express, Next.js, React | **Infra:** Docker, AWS, Linux, GitHub Actions |
-| **Practice:** Leakage-free CV, calibration, eval harnesses | **Data & AI:** PostgreSQL, Prisma, Drizzle, OpenAI API | **QA:** pytest, Vitest, Playwright, structured review loops |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-dark.svg" alt="Tools and technologies" width="100%" />
+</picture>
+
+Also working daily with **scikit-learn**, **NumPy**, **Pandas**, **SciPy**, **Express**, **Prisma**, **Drizzle**, **pytest**, and multi-agent development workflows (**T3 Code**, **OpenAI Codex**, **Google Gemini Antigravity**) paired with structured review systems.
 
 ---
 
-### GitHub Snapshot
+### Activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=issues&bg_color=14171f&title_color=fbbf24&text_color=a1a7b3&icon_color=f59e0b&border_color=262b36&ring_color=fbbf24&hide_border=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=issues&bg_color=fafaf9&title_color=b45309&text_color=52525b&icon_color=d97706&border_color=e5e3dc&ring_color=d97706&hide_border=false" />
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=issues&bg_color=14171f&title_color=fbbf24&text_color=a1a7b3&icon_color=f59e0b&border_color=262b36&ring_color=fbbf24&hide_border=false" alt="Tran Dinh Quan GitHub Stats" height="154" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=issues&bg_color=0f0f0f&title_color=ffffff&text_color=a1a1aa&icon_color=dafa9c&border_color=262626&ring_color=dafa9c&hide_border=false" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=issues&bg_color=ffffff&title_color=18181b&text_color=52525b&icon_color=15803d&border_color=e5e5e5&ring_color=15803d&hide_border=false" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=quan3107&show_icons=true&hide=issues&bg_color=0f0f0f&title_color=ffffff&text_color=a1a1aa&icon_color=dafa9c&border_color=262626&ring_color=dafa9c&hide_border=false" alt="Tran Dinh Quan GitHub Stats" height="154" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=quan3107&theme=tokyonight&background=14171f&ring=fbbf24&fire=f59e0b&currStreakLabel=fbbf24&currStreakNum=fbbf24&sideNums=f3f4f6&sideLabels=a1a7b3&dates=717887&stroke=262b36&border=262b36&hide_border=false&disable_animations=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=quan3107&theme=default&background=fafaf9&ring=d97706&fire=b45309&currStreakLabel=b45309&currStreakNum=b45309&sideNums=18181b&sideLabels=52525b&dates=71717a&stroke=e5e3dc&border=e5e3dc&hide_border=false&disable_animations=true" />
-    <img src="https://streak-stats.demolab.com/?user=quan3107&theme=tokyonight&background=14171f&ring=fbbf24&fire=f59e0b&currStreakLabel=fbbf24&currStreakNum=fbbf24&sideNums=f3f4f6&sideLabels=a1a7b3&dates=717887&stroke=262b36&border=262b36&hide_border=false&disable_animations=true" alt="Tran Dinh Quan GitHub Streak" height="154" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=quan3107&theme=tokyonight&background=0f0f0f&ring=dafa9c&fire=dafa9c&currStreakLabel=ffffff&currStreakNum=dafa9c&sideNums=ffffff&sideLabels=a1a1aa&dates=71717a&stroke=262626&border=262626&hide_border=false&disable_animations=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=quan3107&theme=default&background=ffffff&ring=15803d&fire=15803d&currStreakLabel=18181b&currStreakNum=15803d&sideNums=18181b&sideLabels=52525b&dates=71717a&stroke=e5e5e5&border=e5e5e5&hide_border=false&disable_animations=true" />
+    <img src="https://streak-stats.demolab.com/?user=quan3107&theme=tokyonight&background=0f0f0f&ring=dafa9c&fire=dafa9c&currStreakLabel=ffffff&currStreakNum=dafa9c&sideNums=ffffff&sideLabels=a1a1aa&dates=71717a&stroke=262626&border=262626&hide_border=false&disable_animations=true" alt="Tran Dinh Quan GitHub Streak" height="154" />
   </picture>
 </p>
 
 ---
 
-### Beyond the Code
+### Background
 
 - **Certifications:** Coursera Machine Learning Specialization · AWS Certified Cloud Practitioner
 - **Languages:** Vietnamese (Native) · English (TOEFL iBT 112 / 120)
-- **Campus:** Former Research Department member at **RMIT Mind Club** · Member of **RMIT Pickleball Club**
-- **Say hello:** [dinhquan97@gmail.com](mailto:dinhquan97@gmail.com)
+- **Campus:** Former Research Department member at RMIT Mind Club · Member of RMIT Pickleball Club
+- **Contact:** [dinhquan97@gmail.com](mailto:dinhquan97@gmail.com)
+
+<sub>Product names and logos are trademarks of their owners.</sub>
