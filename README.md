@@ -19,7 +19,7 @@
     <a href="https://www.rmit.edu.vn/"><img src="https://img.shields.io/badge/RMIT%20Vietnam-B.IT%20%28Minor%20in%20AI%29-0d9488?style=for-the-badge&labelColor=0f172a" alt="RMIT Vietnam" /></a>
     <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City%2C%20VN-0d9488?style=for-the-badge&labelColor=0f172a" alt="Location" />
     <br/>
-    <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-14b8a6?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0f172a" alt="AWS Cloud Practitioner" />
+    <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-14b8a6?style=for-the-badge&labelColor=0f172a" alt="AWS Cloud Practitioner" />
     <img src="https://img.shields.io/badge/TOEFL%20iBT-112%20%2F%20120-14b8a6?style=for-the-badge&labelColor=0f172a" alt="TOEFL iBT 112" />
     <img src="https://komarev.com/ghpvc/?username=quan3107&label=Profile%20Views&color=0d9488&style=for-the-badge" alt="Profile Views" />
   </p>
@@ -108,7 +108,7 @@ Hey, I'm **Quan**, an IT student minoring in AI at **RMIT University Vietnam**. 
     <td>
       <img src="https://img.shields.io/badge/FastAPI-0f172a?style=for-the-badge&logo=fastapi&logoColor=2dd4bf" alt="FastAPI" />
       <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/OpenAI%20API-0f172a?style=for-the-badge&logo=openai&logoColor=2dd4bf" alt="OpenAI API" />
+      <img src="https://img.shields.io/badge/OpenAI%20API-0f172a?style=for-the-badge" alt="OpenAI API" />
       <img src="https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=2dd4bf" alt="Node.js" />
       <img src="https://img.shields.io/badge/Express-0f172a?style=for-the-badge&logo=express&logoColor=2dd4bf" alt="Express" />
       <img src="https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=2dd4bf" alt="Next.js" />
@@ -120,7 +120,7 @@ Hey, I'm **Quan**, an IT student minoring in AI at **RMIT University Vietnam**. 
     <td><b>AI Agent Tools</b></td>
     <td>
       <img src="https://img.shields.io/badge/T3%20Code-Multi--Agent%20Orchestration-0d9488?style=for-the-badge&labelColor=0f172a" alt="T3 Code" />
-      <img src="https://img.shields.io/badge/OpenAI%20Codex-0f172a?style=for-the-badge&logo=openai&logoColor=2dd4bf" alt="OpenAI Codex" />
+      <img src="https://img.shields.io/badge/OpenAI%20Codex-0f172a?style=for-the-badge" alt="OpenAI Codex" />
       <img src="https://img.shields.io/badge/Gemini%20Antigravity-0f172a?style=for-the-badge&logo=googlegemini&logoColor=2dd4bf" alt="Google Gemini Antigravity" />
     </td>
   </tr>
@@ -128,12 +128,12 @@ Hey, I'm **Quan**, an IT student minoring in AI at **RMIT University Vietnam**. 
     <td><b>Cloud &amp; DevOps</b></td>
     <td>
       <img src="https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=2dd4bf" alt="Docker" />
-      <img src="https://img.shields.io/badge/AWS-0f172a?style=for-the-badge&logo=amazonwebservices&logoColor=2dd4bf" alt="AWS" />
+      <img src="https://img.shields.io/badge/AWS-0f172a?style=for-the-badge" alt="AWS" />
       <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=2dd4bf" alt="Git" />
       <img src="https://img.shields.io/badge/GitHub%20Actions-0f172a?style=for-the-badge&logo=githubactions&logoColor=2dd4bf" alt="GitHub Actions" />
       <img src="https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=2dd4bf" alt="Linux" />
       <img src="https://img.shields.io/badge/pytest-0f172a?style=for-the-badge&logo=pytest&logoColor=2dd4bf" alt="pytest" />
-      <img src="https://img.shields.io/badge/Playwright-0f172a?style=for-the-badge&logo=playwright&logoColor=2dd4bf" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Playwright-0f172a?style=for-the-badge" alt="Playwright" />
     </td>
   </tr>
   <tr>
@@ -161,9 +161,9 @@ Hey, I'm **Quan**, an IT student minoring in AI at **RMIT University Vietnam**. 
       </td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=quan3107&background=070d17&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&currStreakNum=2dd4bf&sideNums=cbd5e1&sideLabels=94a3b8&dates=94a3b8&border=1e293b&hide_border=false" />
-          <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=quan3107&background=f8fafc&ring=0d9488&fire=0d9488&currStreakLabel=0f766e&currStreakNum=0f766e&sideNums=1e293b&sideLabels=64748b&dates=64748b&border=cbd5e1&hide_border=false" />
-          <img src="https://streak-stats.demolab.com/?user=quan3107&background=070d17&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&currStreakNum=2dd4bf&sideNums=cbd5e1&sideLabels=94a3b8&dates=94a3b8&border=1e293b&hide_border=false" alt="Tran Dinh Quan's GitHub Streak" height="175" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=quan3107&theme=tokyonight&background=070d17&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&currStreakNum=2dd4bf&sideNums=e2e8f0&sideLabels=94a3b8&dates=94a3b8&stroke=1e293b&border=1e293b&hide_border=false&disable_animations=true" />
+          <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=quan3107&theme=default&background=f8fafc&ring=0d9488&fire=0d9488&currStreakLabel=0f766e&currStreakNum=0f766e&sideNums=1e293b&sideLabels=64748b&dates=64748b&stroke=cbd5e1&border=cbd5e1&hide_border=false&disable_animations=true" />
+          <img src="https://streak-stats.demolab.com/?user=quan3107&theme=tokyonight&background=070d17&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&currStreakNum=2dd4bf&sideNums=e2e8f0&sideLabels=94a3b8&dates=94a3b8&stroke=1e293b&border=1e293b&hide_border=false&disable_animations=true" alt="Tran Dinh Quan's GitHub Streak" height="175" />
         </picture>
       </td>
     </tr>
